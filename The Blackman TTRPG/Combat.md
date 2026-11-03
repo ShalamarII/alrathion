@@ -13,3 +13,8 @@ When you attack someone they get a defense. The part of the body they attack has
 
 Spells can only be used once per {Time}. This is regardless of enhancement points, as Spells do not have enhancement points. To make up for this tradeoff, spells are often better at doing X, Y or Z than their repeatable versions.
 
+When you take an attack, you build up 1 "Harm". When you take a critical attack, you take 2 "Harm". Your health is equal to your VIT dice + any modifiers.
+
+Armor is bonus health that is added on to your base health. Once it reaches max Harm it breaks (repairable). You can apply damage to it as you want.
+
+> If you take 3 damage, you may apply 2 to your armor and 1 to yourself.

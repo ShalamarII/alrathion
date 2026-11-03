@@ -54,11 +54,12 @@ SOC: d6
 
 ## Inventory
 
-| Item | Qty | Weight |
-|---|---|---|
-| Rations | 5 | 5 |
-| Rope, 50 ft. |  | 5 |
-| [[Adventurer's Pack]] |  | 8 |
-| Small Axe |  | 2 |
-| Small Hook |  | 1 |
-| Suloi Poison |  | 0 |
+| Item | Qty | Weight | Cost |
+|---|---|---|---|
+| Rations | 5 | 5 | 3 |
+| Rope, 50 ft. |  | 5 | 5 |
+| [[Adventurer's Pack]] | 1 | 8 | 30 |
+| Small Axe |  | 2 | 5 |
+| Small Hook |  | 1 | 5 |
+| [[Suloi Poison]] |  | 0 | 15 |
+| Map | 1 | 0 |  |
