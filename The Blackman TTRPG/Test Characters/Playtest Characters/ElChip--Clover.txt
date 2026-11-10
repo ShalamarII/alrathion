@@ -1,0 +1,89 @@
+### Character
+
+name: El Chip, Seller of Charms
+tale: Wizard
+race: Bearfolk
+
+### Base
+
+
+Size: Small (4'2)
+Currency: 20
+Speed: 3
+
+### Health
+
+Health:  8 / 8
+Mana Pool: 12 / 12
+
+### Stats
+
+INT: 1d12
+STR: 1d8
+DEX: 1d10
+VIG: 1d8
+SOC: 1d10
+
+### INVENTORY
+
+Item                            Qty  Weight  Cost
+------------------------------  ---  ------  ----
+Rations                           5       5     3
+Rope, 50 ft.                      1       5     5
+Adventurer's Pack                 1       8    30
+Small Axe                         1       2     5
+Small Hook                        1       1     5
+A sick ass hat                    1            -4
+Ring of Dampen Mind               1            15
+Disc of Electrokinetic Surfing    1            30
+Glass of Amplify Sound            1            26
+Gauntlet of Call Lightning        3            13
+
+### SKILLS
+
+Skill      Learned  Complexity Dice
+-----      -------  ---------------
+Artificing Yes       d12
+Marketing  Yes       d10
+
+### SPELLS
+
+Spell                   Cost  Description
+----------------------  ----  ------------------------------------------------------------
+Lightning Aura          1     You project an aura of lightning from yourself. Any enemy
+                              within 2 hexes takes 1 damage/cost.
+
+Electrokinetic Surfing  2     [Focus] You manifest a field of electricity underneath your
+                              feet, creating a buffer between you and the ground,
+                              mitigating terrain differences. You can move double your
+                              move for 20 seconds.
+
+Call Lightning          2     Cause storm clouds to appear above your head. You can cause
+                              a lightning to strike a target, dealing 2 [Lightning] damage
+                              per cost. If there is a conductor within 1 Hex of the
+                              target, the lightning changes target to them. If lightning
+                              hits water or metal, it counts as [E. Electrocution].
+
+Dampen Mind             2     [Psy] You release a psychic force from yourself, quieting
+                              the surroundings. Anyone you designate within range must
+                              succeed a VIG roll or become stunned.
+
+Amplify Sound           3     You cause a cacophony of sound to erupt from the slightest
+                              noise. Anyone within range rolls VIG. On failure, they
+                              become [Nauseated].
+
+
+### ABILITIES
+
+Ability                    Enhanced?  Type
+-------------------------  ---------  -------
+Gadget Maker (Touch Only)             Passive
+
+## Appearance
+
+El Chip is a small, brown Bearfolk.
+
+### Notes
+
+El Chip is a small, brown bearfolk. She sells magical knickknacks. When
+crafted, all magical effects are only applied by touch.

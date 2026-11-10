@@ -11,5 +11,6 @@
   "canvas-draw",
   "unitade",
   "atlas-vtt",
-  "sheetsmith"
+  "sheetsmith",
+  "better-export-pdf"
 ]

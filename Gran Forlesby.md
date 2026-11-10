@@ -5,52 +5,45 @@ sheet-layout: TBTTRPG
 ## Character
 
 ```sheet
-name: John D. Dragon
-tale: 
-```
-
-## Health
-
-```sheet
-Health:  0 / 8
+name: Gran Forlesby
 ```
 
 ## Base
 
 ```sheet
 Size: Medium
-Speed: 2
-Currency: 15
+Speed: 3
+Currency: 25
 ```
 
 ## Stats
 
 ```sheet
-STR: d8
-DEX: d10
-INT: d8
-VIG: d8
-SOC: d6
+STR: 1d8
+DEX: 1d10
+INT: 1d6
+VIG: 1d8
+SOC: 1d10
 ```
 
 ## Skills
 
 | Skill | Learned | Complexity Dice |
 |---|---|---|
-| Acrobatics |  | d10 |
-| Stealth |  | d10 |
-| Thievery |  | d12 |
-| Climbing |  | d10 |
-| Alchemy (Poisons) |  | d12 |
+| Medicine |  | d12 |
+| Tracking |  | d10 |
+| Foraging |  | d8 |
+| Cooking |  | d8 |
+| Archery |  | d10 |
 
 ## Abilities
 
 | Ability | Enhanced? | Type |
 |---|---|---|
-| [[Chokehold]] |  | Active |
-| [[Piercing Stab]] |  | Active |
-| [[Silent Steps]] |  | Active |
+| [[Whistle Shot]] |  | Active |
+| [[Bola Shot]] |  | Active |
 | [[Craft Poison]] |  | Tactics |
+| Dress Wounds |  | Tactics |
 
 ## Inventory
 
@@ -61,5 +54,5 @@ SOC: d6
 | [[Adventurer's Pack]] | 1 | 8 | 30 |
 | Small Axe |  | 2 | 5 |
 | Small Hook |  | 1 | 5 |
-| [[Suloi Poison]] |  | 0 | 15 |
 | Map | 1 | 0 |  |
+| Hardwood Bow |  |  | 15 |

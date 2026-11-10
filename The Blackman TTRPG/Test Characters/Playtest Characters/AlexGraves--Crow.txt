@@ -1,0 +1,90 @@
+CHARACTER
+
+Name:  Alex Graves
+Race:  Human
+Tale:  Soldier
+
+
+HEALTH
+
+Health:           / 12
+Tactic Points:  4 / 4
+
+
+BASE
+
+Size:      Medium (5ft 10)
+Speed:     4
+Currency:  25
+
+
+STATS
+
+STR:  d12
+DEX:  d10
+INT:  d8
+VIG:  d12
+SOC:  d8
+
+
+SKILLS
+
+Skill            Learned  Complexity Dice
+---------------  -------  ---------------
+Swordfighting             d12
+Axe Throwing              d10
+Archery                   d10
+Combat Medicine           d10
+Foraging                  d8
+
+
+INVENTORY
+
+Item               Qty  Weight  Cost
+-----------------  ---  ------  ----
+Rations              5       5     3
+Rope, 50 ft.         1       5     5
+Adventurer's Pack    1       8    30
+Broad Axe            1       2     5
+Small Hammer         1       1     5
+Map                  1       0
+Hardwood Bow         1       3    15
+Iron Longsword       1       2    12
+
+
+ABILITIES
+
+Ability         Enhanced?  Type    Range    Affects          Description
+--------------  ---------  ------  -------  ---------------  ------------------------------------------------------------
+Crescent Slash             Active  1 Hex    1 target         The user uses a [Slashing] damage weapon to crush a target.
+                                                             The target rolls against the user's Weapon Skill Max. On a
+                                                             success, the user rolls the Weapon's Base Damage + their
+                                                             Weapon Skill Dice.
+
+Battering Blow             Active  1 Hex    1 target         The user uses a [Bludgeoning] damage weapon to crush a
+                                                             target. The target rolls against the user's Weapon Skill
+                                                             Max. On a success, the user rolls the Weapon's Base Damage +
+                                                             Weapon Skill Dice.
+
+Rallying Cry               Active  8 Hexes  Allies in range  The user makes an exclamation, raising the spirits of any
+                                                             associated with it. One member of the enemy may try and
+                                                             exclaim in response! Roll an opposed SOC check against them.
+                                                             On a success, any allies of the winning party in range will
+                                                             take their turn first next turn.
+
+Piercing Stab              Active  1 Hex    1 target         The user uses a [Piercing] damage weapon to stab a target.
+                                                             The target rolls against the user's Weapon Skill Max. On a
+                                                             success, the user rolls the Weapon's Base Damage + their
+                                                             Weapon Skill Dice.
+
+
+APPEARANCE
+
+Tan, lightly scarred man, with more experience than his age should
+show.
+
+
+NOTES
+
+Soldier turned mercenary that hangs around the adventurer's guild
+looking for quest.

@@ -7,7 +7,7 @@ cost: 1
 image:
 pgRef: PG Ref.
 variants:
-  - type: Sheer
+  - type: Default
     dataRef:
     description: "You wrap your arm around a target's neck, ensuring they cannot breate normally. If you surprise your target, hold them in the [Grappled] condition (HG pg. ). If not, roll an opposed DEX|STR check to hold them in the [Grappled] condition. After two turns, they fall [unconsious]."
 ---

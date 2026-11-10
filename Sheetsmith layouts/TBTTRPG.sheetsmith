@@ -20,6 +20,10 @@
 				{
 					"key": "fate",
 					"name": "Fate"
+				},
+				{
+					"key": "race",
+					"name": "Race"
 				}
 			],
 			"hideLabel": true,
@@ -175,7 +179,7 @@
 			"label": "Notes",
 			"position": {
 				"col": 1,
-				"row": 14,
+				"row": 16,
 				"width": 6,
 				"height": 1
 			}
@@ -184,11 +188,13 @@
 			"columns": [
 				{
 					"key": "Cost",
-					"type": "number"
+					"type": "number",
+					"total": true
 				},
 				{
 					"key": "Qty",
-					"type": "number"
+					"type": "number",
+					"total": true
 				},
 				{
 					"key": "Weight",
@@ -208,6 +214,17 @@
 				"height": 1
 			},
 			"rows": []
+		},
+		{
+			"id": "rich_text_2",
+			"type": "rich-text",
+			"label": "Appearance",
+			"position": {
+				"col": 1,
+				"row": 15,
+				"width": 6,
+				"height": 1
+			}
 		}
 	]
 }

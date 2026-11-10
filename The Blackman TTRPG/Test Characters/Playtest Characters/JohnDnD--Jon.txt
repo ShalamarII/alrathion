@@ -1,0 +1,78 @@
+## Character
+
+name: John D&D
+tale: Assasin
+race: Dragon-Born
+
+
+## Health
+
+Health:  8 / 8
+
+
+## Base
+
+Size: Medium (6ft)
+Speed: 2
+Currency: 15
+
+
+### Stats
+
+STR: d10
+DEX: d12
+INT: d10
+VIG: d8
+SOC: d6
+
+### Skills
+
+Skill              Learned  Complexity Dice
+-----------------  -------  ---------------
+Acrobatics                  d10
+Stealth                     d10
+Thievery                    d12
+Daggercraft                 d10
+Alchemy (Poisons)           d12
+
+### Abilities
+
+Ability        Type     Description                                                   Range  Target
+-------------  -------  ------------------------------------------------------------  -----  --------
+Chokehold      Active   You wrap your arm around a target's neck, ensuring they       1 Hex  1 target
+                        cannot breathe normally. If you surprise your target, hold
+                        them in the [E. Grappled] condition. If not, roll
+                        an opposed DEX|STR check to hold them in the [Grappled]
+                        condition. After two turns, they fall [Unconscious].
+
+Piercing Stab  Active   The user uses a [Piercing] damage weapon to stab a target.    1 Hex  1 target
+                        The target rolls against the user's Weapon Skill Max. On a
+                        failure, the target takes 1 harm.
+
+Lacerate Flesh  Active   The user uses a [slashing] damage weapon to lacerate a        1 Hex  1 target
+                         target. The target rolls against the user's Weapon Skill
+                         Max. On a success, the user deals 1 [Slashing] damage and applies [Bleeding].
+Silent Steps   Active   Move silently, obtaining the [Stealthed] status for 5 turns   Self   Self
+                        or until you attack.
+
+Craft Poison   Tactics  You begin to craft a vial of poison. It has base charges
+                        equal to your proficiency with the [Potion-Crafting] skill.
+                        You need the materials to make it and the time it takes to
+                        create is X days equivalent to the loot modifier.
+                        Poison-Crafting applies to your currently Crafting.
+						
+
+### Inventory
+
+Item               Qty  Weight  Cost Description
+-----------------  ---  ------  ---- -----------
+Rations              5       5     3
+Rope, 50 ft.                 5     5
+Adventurer's Pack    1       8    30
+Small Axe                    2     5
+Small Hook                   1     5
+Suloi Poison                 0    15 Targets killed turn to stone.
+
+## Notes
+
+Assassin for the Adventurer's Guild. He began his life as an assassin after his parent

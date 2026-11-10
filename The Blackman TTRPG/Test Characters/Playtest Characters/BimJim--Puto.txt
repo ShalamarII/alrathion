@@ -1,0 +1,56 @@
+CHARACTER
+
+Name:  Bim Jim
+Race:  Human
+
+BASE
+
+Size:      Short (5ft 4)
+Speed:     3
+Currency:  25
+
+
+STATS
+
+STR:  1d8
+DEX:  1d10
+INT:  1d6
+VIG:  1d8
+SOC:  1d10
+
+
+SKILLS
+
+Skill     Learned  Complexity Dice
+--------  -------  ---------------
+Medicine           d12
+Tracking           d10
+Foraging           d8
+Cooking            d8
+Archery            d10
+
+
+ABILITIES
+
+Ability       Enhanced?  Type    Range    Affects   Description
+------------  ---------  ------  -------  --------  ------------------------------------------------------------
+Whistle Shot             Active  6 Hexes  1 target  Shoot your bow with grand precision. The target rolls
+                                                    against the user's Weapon Skill Max. On a success, the user
+                                                    rolls the Weapon's Base Damage + their Weapon Skill Dice.
+
+Bola Shot                Active  4 Hexes  1 target  Throw your bolas, aiming to entangle the target. The target
+                                                    rolls against the user's Bola Skill Max. On a success, the
+                                                    user rolls applies [Grappled] (Strength).
+
+
+INVENTORY
+
+Item               Qty  Weight  Cost
+-----------------  ---  ------  ----
+Rations              5       5     3
+Rope, 50 ft.                 5     5
+Adventurer's Pack    1       8    30
+Small Axe                    2     5
+Small Hook                   1     5
+Map                  1       0
+Hardwood Bow                      15
